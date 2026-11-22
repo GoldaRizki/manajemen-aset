@@ -13,11 +13,11 @@
 			<div class="accordion accordion-flush">
 				<div class="accordion-item">
 					<h2 class="accordion-header" id="kt_accordion_1_header_1">
-						<button class="accordion-button fs-4 fw-bold collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#kt_accordion_1_body_1" aria-expanded="true" aria-controls="kt_accordion_1_body_1">
+						<button class="accordion-button fs-4 fw-bold " type="button" data-bs-toggle="collapse" data-bs-target="#kt_accordion_1_body_1" aria-expanded="true" aria-controls="kt_accordion_1_body_1">
 							Lokasi
 						</button>
 					</h2>
-					<div id="kt_accordion_1_body_1" class="accordion-collapse collapse" aria-labelledby="kt_accordion_1_header_1">
+					<div id="kt_accordion_1_body_1" class="accordion-collapse collapse show" aria-labelledby="kt_accordion_1_header_1">
 						<div class="accordion-body">
 
 							<!--begin::Checkbox-->
@@ -41,11 +41,11 @@
 
 				<div class="accordion-item">
 					<h2 class="accordion-header" id="kt_accordion_1_header_2">
-						<button class="accordion-button fs-4 fw-bold collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#kt_accordion_1_body_2" aria-expanded="false" aria-controls="kt_accordion_1_body_2">
+						<button class="accordion-button fs-4 fw-bold " type="button" data-bs-toggle="collapse" data-bs-target="#kt_accordion_1_body_2" aria-expanded="true" aria-controls="kt_accordion_1_body_2">
 							Unit
 						</button>
 					</h2>
-					<div id="kt_accordion_1_body_2" class="accordion-collapse collapse" aria-labelledby="kt_accordion_1_header_2">
+					<div id="kt_accordion_1_body_2" class="accordion-collapse collapse show" aria-labelledby="kt_accordion_1_header_2">
 						<div class="accordion-body">
 							
 				
@@ -71,11 +71,11 @@
 
 				<div class="accordion-item">
 					<h2 class="accordion-header" id="kt_accordion_1_header_3">
-						<button class="accordion-button fs-4 fw-bold collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#kt_accordion_1_body_3" aria-expanded="false" aria-controls="kt_accordion_1_body_3">
+						<button class="accordion-button fs-4 fw-bold " type="button" data-bs-toggle="collapse" data-bs-target="#kt_accordion_1_body_3" aria-expanded="true" aria-controls="kt_accordion_1_body_3">
 							Kategori
 						</button>
 					</h2>
-					<div id="kt_accordion_1_body_3" class="accordion-collapse collapse" aria-labelledby="kt_accordion_1_header_3">
+					<div id="kt_accordion_1_body_3" class="accordion-collapse collapse show" aria-labelledby="kt_accordion_1_header_3">
 						<div class="accordion-body">
 
 

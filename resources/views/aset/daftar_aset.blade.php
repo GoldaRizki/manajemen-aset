@@ -59,22 +59,22 @@
 														<!--begin::Table container-->
 														<div class="table-responsive">
 															<!--begin::Table-->
-															<table id="kt_project_users_table" class="table table-row-bordered table-row-dashed gy-4 align-middle fw-bolder">
+															<table class="table table-row-bordered table-row-dashed gy-4 align-middle fw-bolder">
 																<!--begin::Head-->
 																<thead class="fs-7 text-gray-400 text-uppercase">
 																	<tr>
 																		<th class="min-w-100px">Kode Barang</th>
-																		<th class="min-w-250px">Nama Barang</th>
+																		<th class="min-w-200px">Nama Barang</th>
 																		<th class="min-w-150px">Tanggal Pengadaan</th>
 																		<th class="min-w-90px">Unit</th>
 																		<th class="min-w-90px">Kategori</th>
 																		<th class="min-w-90px">Lokasi</th>
-																		<th class="min-w-50px text-end">Aksi</th>
+																		<th class="min-w-50px text-center">Aksi</th>
 																	</tr>
 																</thead>
 																<!--end::Head-->
 																<!--begin::Body-->
-																<tbody class="fs-6">
+																<tbody class="fs-7">
 																	<tr>
 																		<td>Itk.67.98.08</td>
 																		<td>Meja Komputer</td>
@@ -88,7 +88,7 @@
 																	</tr>
 																	<tr>
 																		<td>Itk.67.98.05</td>
-																		<td>Meja Komputer</td>
+																		<td>Meja Komputer wdwdw dwd wdwwd	</td>
 																		<td>15 April 2025</td>
 																		<td>ITIKAS</td>
 																		<td>Perabotan</td>

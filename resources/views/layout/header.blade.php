@@ -3,7 +3,9 @@
 		<!--begin::Container-->
 		<div class="container-xxl d-flex align-items-stretch justify-content-between">
 			<!--begin::Brand-->
-			<div class="d-flex align-items-center flex-grow-1 flex-lg-grow-0 w-lg-225px me-5">
+			<div class="d-flex align-items-center flex-grow-1 flex-lg-grow-0 w-md-225px me-5">
+
+			
 				<!--begin::Aside mobile toggle-->
 				<div class="btn btn-icon btn-active-icon-primary ms-n2 me-2 d-flex d-lg-none" id="kt_aside_toggle">
 					<!--begin::Svg Icon | path: icons/duotune/abstract/abs015.svg-->
@@ -16,15 +18,21 @@
 					<!--end::Svg Icon-->
 				</div>
 				<!--end::Aside mobile toggle-->
+
+				
 				<!--begin::Logo-->
-				<a href="{{ url("/") }}">
+				<a href="{{ url('/') }}">
                     <span class="text-primary h1">Manajemen Aset</span>
 				</a>
 				<!--end::Logo-->
 			</div>
 			<!--end::Brand-->
+							
+
 			<!--begin::Wrapper-->
-			<div class="d-flex align-items-stretch justify-content-between flex-lg-grow-1">
+			
+
+			<div class="d-flex align-items-stretch justify-content-between flex-md-grow-1">
 
 				@include('layout.partials.navbar')
 
@@ -32,6 +40,8 @@
 
 			</div>
 			<!--end::Wrapper-->
+
+
 		</div>
 		<!--end::Container-->
 	</div>

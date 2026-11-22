@@ -40,7 +40,7 @@ License: For each use you must have a valid license purchased only from above li
 	</head>
 	<!--end::Head-->
 	<!--begin::Body-->
-	<body id="kt_body" class="header-fixed header-tablet-and-mobile-fixed aside-enabled">
+	<body id="kt_body" class="header-fixed header-tablet-and-mobile-fixed">
 		<!--begin::Main-->
 		<!--begin::Root-->
 		<div class="d-flex flex-column flex-root">
@@ -55,15 +55,18 @@ License: For each use you must have a valid license purchased only from above li
 				<div id="kt_content_container" class="d-flex flex-column-fluid align-items-stretch container-xxl">
 					
 					<!--begin::Wrapper-->
-					<div class="wrapper d-flex flex-column flex-row-fluid mt-5 mt-lg-10" id="kt_wrapper">
+					<div class="d-flex flex-column flex-row-fluid mt-5 mt-lg-10" id="kt_wrapper">
 						<!--begin::Content-->
+						<!--
 						<div class="content">
+						-->
 
 
 							@yield('konten_utama')
 
-
+						<!--
 						</div>
+						-->
 						<!--end::Content-->
 
 

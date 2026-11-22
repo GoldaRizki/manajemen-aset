@@ -1,6 +1,7 @@
 <?php
 
 use App\Http\Controllers\AsetController;
+use App\Http\Controllers\LokasiController;
 use Illuminate\Support\Facades\Route;
 
 /*
@@ -18,5 +19,5 @@ Route::get('/', function () {
     return view('welcome');
 });
 
-
+Route::get('/lokasi', [LokasiController::class, "get"]);
 Route::get('/aset', [AsetController::class, "get"]);

@@ -2,11 +2,10 @@
 
 namespace Database\Seeders;
 
-use App\Models\Ruangan;
+use App\Models\Lokasi;
 use Illuminate\Database\Seeder;
 
-
-class RuanganSeeder extends Seeder
+class LokasiSeeder extends Seeder
 {
     /**
      * Run the database seeds.
@@ -17,8 +16,8 @@ class RuanganSeeder extends Seeder
     {
         //
 
-        Ruangan::Create([
-            "nama_ruangan" => "Basement"
-        ]);
+        Lokasi::create([
+            'nama_lokasi' => 'Gorong-gorong'
+        ])
     }
 }

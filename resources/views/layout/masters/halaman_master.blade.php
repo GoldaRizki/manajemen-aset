@@ -1,0 +1,92 @@
+@extends('layout.halaman_utama')
+
+@section('customCss')
+	<link href="{{ url('/assets/plugins/custom/datatables/datatables.bundle.css') }}" rel="stylesheet" type="text/css" />
+@endsection
+
+
+@section('konten_utama')
+
+							<!--begin::Toolbar-->
+							<div class="toolbar d-flex flex-stack flex-wrap mb-5 mb-lg-7" id="kt_toolbar">
+								<!--begin::Page title-->
+								<div class="page-title d-flex flex-column py-1">
+									<!--begin::Title-->
+									<h1 class="d-flex align-items-center my-1">
+										<span class="text-dark fw-bolder fs-1">@yield('judul')</span>
+									</h1>
+									<!--end::Title-->
+								</div>
+								<!--end::Page title-->
+							</div>
+							<!--end::Toolbar-->
+
+
+
+							<!--begin::Post-->
+							<div class="post" id="kt_post">
+								<!--begin::Search vertical-->
+								<div class="d-flex flex-column flex-lg-row p-1">
+									
+
+
+									
+									<!--begin::Layout-->
+									<div class="flex-lg-row-fluid">
+										
+
+
+
+										<!--begin::Tab Content-->
+										<div class="tab-content">
+											
+											<!--begin::Tab pane-->
+											<div id="kt_project_users_table_pane" class="tab-pane fade show active">
+												<!--begin::Card-->
+												<div class="card card-flush">
+													<!--begin::Card body-->
+													<div class="card-body pt-0">
+														<!--begin::Table container-->
+														<div class="table-responsive">
+
+
+															@yield('tabel_master')
+														
+
+														</div>
+														<!--end::Table container-->
+													</div>
+													<!--end::Card body-->
+												</div>
+												<!--end::Card-->
+											</div>
+											<!--end::Tab pane-->
+
+
+
+										</div>
+										<!--end::Tab Content-->
+									</div>
+									<!--end::Layout-->
+								</div>
+
+
+							</div>
+							<!--end::Post-->
+
+@endsection
+
+@section('custom_modal')
+
+	@include('layout.masters.partials.modal')
+
+@endsection
+
+
+
+@section('custom_js')
+
+	<script src="{{ url('/assets/plugins/custom/datatables/datatables.bundle.js') }}"></script>
+
+
+@endsection
