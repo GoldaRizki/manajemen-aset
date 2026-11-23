@@ -10,7 +10,7 @@ class AsetController extends Controller
 
     public function get(Request $request){
         
-        return view('aset.daftar_aset', ['halaman' => 'aset']);
+        return view('feature.aset.daftar_aset', ['halaman' => 'aset']);
     }
 
 }

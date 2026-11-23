@@ -86,7 +86,25 @@
 
 @section('custom_js')
 
-	<script src="{{ url('/assets/plugins/custom/datatables/datatables.bundle.js') }}"></script>
 
+	<script src="{{ url('/assets/plugins/custom/datatables/datatables.bundle.js') }}"></script>
+					
+	<script>
+
+		function reset_modal_tambah(){
+			let form_tambah = document.getElementById('modal_tambah').getElementsByTagName('form');
+			form_tambah.forEach(form => {
+				form.reset();				
+			});
+		}
+
+		function reset_modal_edit(){
+			let form_tambah = document.getElementById('modal_edit').getElementsByTagName('form');
+			form_tambah.forEach(form => {
+				form.reset();				
+			});
+		}
+
+	</script>
 
 @endsection

@@ -28,7 +28,7 @@
 								<!--begin::Search vertical-->
 								<div class="d-flex flex-column flex-lg-row p-1">
 									
-									@include('aset.partials.filter_samping')
+									@include('feature.aset.partials.filter_samping')
 
 									
 									<!--begin::Layout-->
@@ -58,6 +58,8 @@
 													<div class="card-body pt-0">
 														<!--begin::Table container-->
 														<div class="table-responsive">
+
+															
 															<!--begin::Table-->
 															<table class="table table-row-bordered table-row-dashed gy-4 align-middle fw-bolder">
 																<!--begin::Head-->

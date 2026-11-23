@@ -18,6 +18,6 @@ class LokasiSeeder extends Seeder
 
         Lokasi::create([
             'nama_lokasi' => 'Gorong-gorong'
-        ])
+        ]);
     }
 }

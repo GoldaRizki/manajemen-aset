@@ -8,8 +8,10 @@ class LokasiController extends Controller
 {
     //
     public function get(){
+
         
-        return view('layout.masters.halaman_master', ['halaman' => 'lokasi']);
+        
+        return view('feature.lokasi.daftar_lokasi', ['halaman' => 'lokasi']);
 
     }
 
