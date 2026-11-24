@@ -7,72 +7,73 @@
 
 @section('konten_utama')
 
-							<!--begin::Toolbar-->
-							<div class="toolbar d-flex flex-stack flex-wrap mb-5 mb-lg-7" id="kt_toolbar">
-								<!--begin::Page title-->
-								<div class="page-title d-flex flex-column py-1">
-									<!--begin::Title-->
-									<h1 class="d-flex align-items-center my-1">
-										<span class="text-dark fw-bolder fs-1">@yield('judul')</span>
-									</h1>
-									<!--end::Title-->
-								</div>
-								<!--end::Page title-->
-							</div>
-							<!--end::Toolbar-->
+				<!--begin::Toolbar-->
+				<div class="toolbar d-flex flex-stack flex-wrap mb-5 mb-lg-7" id="kt_toolbar">
+					<!--begin::Page title-->
+					<div class="page-title d-flex flex-column py-1">
+						<!--begin::Title-->
+						<h1 class="d-flex align-items-center my-1">
+							<span class="text-dark fw-bolder fs-1">@yield('judul')</span>
+						</h1>
+						<!--end::Title-->
+					</div>
+					<!--end::Page title-->
+				</div>
+				<!--end::Toolbar-->
 
 
 
-							<!--begin::Post-->
-							<div class="post" id="kt_post">
-								<!--begin::Search vertical-->
-								<div class="d-flex flex-column flex-lg-row p-1">
-									
-
-
-									
-									<!--begin::Layout-->
-									<div class="flex-lg-row-fluid">
-										
+				<!--begin::Post-->
+				<div class="post" id="kt_post">
+					<!--begin::Search vertical-->
+					<div class="d-flex flex-column flex-lg-row p-1">
 
 
 
-										<!--begin::Tab Content-->
-										<div class="tab-content">
-											
-											<!--begin::Tab pane-->
-											<div id="kt_project_users_table_pane" class="tab-pane fade show active">
-												<!--begin::Card-->
-												<div class="card card-flush">
-													<!--begin::Card body-->
-													<div class="card-body pt-0">
-														<!--begin::Table container-->
-														<div class="table-responsive">
 
+						<!--begin::Layout-->
+						<div class="flex-lg-row-fluid">
 
-															@yield('tabel_master')
-														
+							<!--begin::Tab Content-->
+							<div class="tab-content">
 
-														</div>
-														<!--end::Table container-->
-													</div>
-													<!--end::Card body-->
-												</div>
-												<!--end::Card-->
-											</div>
-											<!--end::Tab pane-->
-
-
-
-										</div>
-										<!--end::Tab Content-->
+									<div class="container-fluid text-end mb-5">
+										<button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#modal_tambah">
+											+ Tambahkan
+										</button>
 									</div>
-									<!--end::Layout-->
-								</div>
+
+
+									<!--begin::Card-->
+									<div class="card card-flush">
+										<!--begin::Card body-->
+										<div class="card-body pt-0">
+
+											<!--begin::Table container-->
+											<div class="table-responsive">
+
+
+												@yield('tabel_master')
+											
+
+											</div>
+											<!--end::Table container-->
+										</div>
+										<!--end::Card body-->
+									</div>
+									<!--end::Card-->
+
 
 
 							</div>
-							<!--end::Post-->
+							<!--end::Tab Content-->
+						</div>
+						<!--end::Layout-->
+					</div>
+
+
+				</div>
+				<!--end::Post-->
 
 @endsection
 
@@ -101,6 +102,13 @@
 		function reset_modal_edit(){
 			let form_tambah = document.getElementById('modal_edit').getElementsByTagName('form');
 			form_tambah.forEach(form => {
+				form.reset();				
+			});
+		}
+
+		function reset_modal_hapus(){
+			let modal_hapus = document.getElementById('modal_hapus').getElementsByTagName('form');
+			modal_hapus.forEach(form => {
 				form.reset();				
 			});
 		}

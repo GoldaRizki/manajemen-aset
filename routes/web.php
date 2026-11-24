@@ -19,5 +19,10 @@ Route::get('/', function () {
     return view('welcome');
 });
 
-Route::get('/lokasi', [LokasiController::class, "get"]);
-Route::get('/aset', [AsetController::class, "get"]);
+Route::get('/lokasi', [LokasiController::class, "index"]);
+Route::put('/lokasi/put', [LokasiController::class, "create"]);
+Route::patch('/lokasi/patch', [LokasiController::class, "update"]);
+Route::delete('/lokasi/delete', [LokasiController::class, "delete"]);
+
+
+Route::get('/aset', [AsetController::class, "index"]);
