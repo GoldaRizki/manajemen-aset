@@ -1,11 +1,11 @@
 <!-- cukup form dan tombol close modals -->
- <form action="/lokasi/put" method="POST">
+ <form action="/ruang/put" method="POST">
     @method('PUT')
     @csrf
 
     <div class="mb-10">
-        <label for="nama_lokasi_tambah" class="form-label">Nama Lokasi</label>
-        <input name="nama_lokasi" type="text" id="nama_lokasi_tambah" class="form-control @error('nama_lokasi', 'error_tambah') is-invalid @enderror form-control-solid" placeholder=""/>
+        <label for="nama_ruang_tambah" class="form-label">Nama Ruang</label>
+        <input name="nama_ruang" type="text" id="nama_ruang_tambah" class="form-control @error('nama_ruang', 'error_tambah') is-invalid @enderror form-control-solid" placeholder=""/>
     </div>
 
     @if ($errors->error_tambah->any())

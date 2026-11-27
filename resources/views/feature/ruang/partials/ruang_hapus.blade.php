@@ -1,8 +1,8 @@
-<form action="/lokasi/delete" method="POST">
+<form action="/ruang/delete" method="POST">
     @method('DELETE')
     @csrf
 
-    <p class="fs-5">Apakah anda yakin mau menghapus lokasi tersebut?</p>
+    <p class="fs-5">Apakah anda yakin mau menghapus ruang tersebut?</p>
 
     <input type="hidden" name="id" id="hapus_id">
 

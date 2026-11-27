@@ -1,7 +1,7 @@
 <?php
 
 use App\Http\Controllers\AsetController;
-use App\Http\Controllers\LokasiController;
+use App\Http\Controllers\RuangController;
 use Illuminate\Support\Facades\Route;
 
 /*
@@ -19,10 +19,10 @@ Route::get('/', function () {
     return view('welcome');
 });
 
-Route::get('/lokasi', [LokasiController::class, "index"]);
-Route::put('/lokasi/put', [LokasiController::class, "create"]);
-Route::patch('/lokasi/patch', [LokasiController::class, "update"]);
-Route::delete('/lokasi/delete', [LokasiController::class, "delete"]);
+Route::get('/ruang', [RuangController::class, "index"]);
+Route::put('/ruang/put', [RuangController::class, "create"]);
+Route::patch('/ruang/patch', [RuangController::class, "update"]);
+Route::delete('/ruang/delete', [RuangController::class, "delete"]);
 
 
 Route::get('/aset', [AsetController::class, "index"]);

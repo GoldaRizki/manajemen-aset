@@ -4,7 +4,7 @@ use Illuminate\Database\Migrations\Migration;
 use Illuminate\Database\Schema\Blueprint;
 use Illuminate\Support\Facades\Schema;
 
-class CreateLokasi extends Migration
+class CreateRuang extends Migration
 {
     /**
      * Run the migrations.
@@ -13,9 +13,9 @@ class CreateLokasi extends Migration
      */
     public function up()
     {
-        Schema::create('lokasi', function (Blueprint $table) {
+        Schema::create('ruang', function (Blueprint $table) {
             $table->id();
-            $table->string('nama_lokasi', 100);
+            $table->string('nama_ruang', 100);
             $table->timestamps();
         });
     }
@@ -27,6 +27,6 @@ class CreateLokasi extends Migration
      */
     public function down()
     {
-        Schema::dropIfExists('lokasi');
+        Schema::dropIfExists('ruang');
     }
 }

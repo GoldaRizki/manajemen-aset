@@ -1,5 +1,5 @@
 
-<form action="/lokasi/patch" method="POST">
+<form action="/ruang/patch" method="POST">
     @method('PATCH')
     @csrf
 
@@ -7,8 +7,8 @@
 
 
     <div class="mb-10">
-        <label for="nama_lokasi_edit" class="form-label">Nama Lokasi</label>
-        <input type="text" name="nama_lokasi" id="nama_lokasi_edit" class="form-control form-control-solid @error('nama_lokasi', 'error_update') is-invalid @enderror" placeholder="..."/>
+        <label for="nama_ruang_edit" class="form-label">Nama Ruang</label>
+        <input type="text" name="nama_ruang" id="nama_ruang_edit" class="form-control form-control-solid @error('nama_ruang', 'error_update') is-invalid @enderror" placeholder="..."/>
     </div>
 
     <div class="mb-10">
@@ -27,9 +27,9 @@
 
 <script>
 
-    function setModalEdit(id, nama_lokasi){
+    function setModalEdit(id, nama_ruang){
         document.getElementById('edit_id').value = id;
-        document.getElementById('nama_lokasi_edit').value = nama_lokasi;
+        document.getElementById('nama_ruang_edit').value = nama_ruang;
     }
 
 

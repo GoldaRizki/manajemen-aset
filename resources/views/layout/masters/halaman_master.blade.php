@@ -37,7 +37,14 @@
 							<!--begin::Tab Content-->
 							<div class="tab-content">
 
+									<div class="h1">
+
+										@yield('judul_halaman')
+
+									</div>
+
 									<div class="container-fluid text-end mb-5">
+
 										<button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#modal_tambah">
 											+ Tambahkan
 										</button>

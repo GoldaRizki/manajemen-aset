@@ -1,5 +1,9 @@
 @extends('layout.masters.halaman_master')
 
+@section('judul_halaman')
+	DAFTAR RUANGAN
+@endsection
+
 @section('tabel_master')
 
 				<!--begin::Table-->
@@ -8,7 +12,7 @@
 				<thead class="fs-7 text-gray-400 text-uppercase">
 					<tr>
 						<th>No</th>
-						<th class="min-w-200px">Lokasi</th>
+						<th class="min-w-200px">Ruang</th>
 						<th colspan="2" class="text-center">Aksi</th>
 
 					</tr>
@@ -16,19 +20,19 @@
 				<!--end::Head-->
 				<!--begin::Body-->
 				<tbody class="fs-7">
-					@foreach ($lokasi as $lok)
+					@foreach ($ruang as $r)
 						<tr>
 							<td>{{ $loop->iteration }}</td>
-							<td>{{ $lok->nama_lokasi }}</td>
+							<td>{{ $r->nama_ruang }}</td>
 							<td class="text-center">
 								<button type="button" class="btn btn-sm btn-warning" 
-								onclick="setModalEdit({{ $lok->id }}, '{{ $lok->nama_lokasi }}')"
+								onclick="setModalEdit({{ $r->id }}, '{{ $r->nama_ruang }}')"
 										data-bs-toggle="modal" 
 										data-bs-target="#modal_edit">Edit</button>
 							</td>
 							<td class="text-center">
 								<button type="button" class="btn btn-sm btn-dark" 
-								onclick="setModalDelete({{ $lok->id }})"
+								onclick="setModalDelete({{ $r->id }})"
 										data-bs-toggle="modal" 
 										data-bs-target="#modal_hapus">Hapus</button>
 							</td>
@@ -53,7 +57,7 @@
 
 @section('form_modal_edit')
 
-	@include('feature.lokasi.partials.lokasi_edit')
+	@include('feature.ruang.partials.ruang_edit')
 
 @endsection
 
@@ -61,11 +65,11 @@
 
 @section('form_modal_tambah')
     
-	@include('feature.lokasi.partials.lokasi_tambah')
+	@include('feature.ruang.partials.ruang_tambah')
 
 @endsection
 
 
 @section('form_modal_hapus')
-	@include('feature.lokasi.partials.lokasi_hapus')
+	@include('feature.ruang.partials.ruang_hapus')
 @endsection
