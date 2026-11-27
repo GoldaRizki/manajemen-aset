@@ -1,6 +1,7 @@
 <?php
 
 use App\Http\Controllers\AsetController;
+use App\Http\Controllers\KategoriController;
 use App\Http\Controllers\RuangController;
 use Illuminate\Support\Facades\Route;
 
@@ -23,6 +24,14 @@ Route::get('/ruang', [RuangController::class, "index"]);
 Route::put('/ruang/put', [RuangController::class, "create"]);
 Route::patch('/ruang/patch', [RuangController::class, "update"]);
 Route::delete('/ruang/delete', [RuangController::class, "delete"]);
+
+
+Route::get('/kategori', [KategoriController::class, "index"]);
+Route::put('/kategori/put', [KategoriController::class, "create"]);
+Route::patch('/kategori/patch', [KategoriController::class, "update"]);
+Route::delete('/kategori/delete', [KategoriController::class, "delete"]);
+
+
 
 
 Route::get('/aset', [AsetController::class, "index"]);

@@ -27,7 +27,7 @@ class RuangController extends Controller
 
         Ruang::create($data);
 
-        return redirect('/ruang')->with('pesan', 'Data berhasil ditambahkan');
+        return redirect(url('/ruang'))->with('pesan', 'Data berhasil ditambahkan');
 
     }
 
@@ -40,7 +40,7 @@ class RuangController extends Controller
 
         Ruang::find($data['id'])->update($data);
 
-        return redirect('/ruang')->with('pesan', 'Data berhasil diubah');
+        return redirect(url('/ruang'))->with('pesan', 'Data berhasil diubah');
     }
 
     public function delete(Request $request){
@@ -51,6 +51,6 @@ class RuangController extends Controller
 
         Ruang::destroy($data['id']);
 
-        return redirect('/ruang')->with('pesan', 'Data telah dihapus!');
+        return redirect(url('/ruang'))->with('pesan', 'Data telah dihapus!');
     }
 }

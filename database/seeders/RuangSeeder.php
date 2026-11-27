@@ -2,6 +2,7 @@
 
 namespace Database\Seeders;
 
+use App\Models\Ruang;
 use Illuminate\Database\Seeder;
 
 class RuangSeeder extends Seeder
@@ -14,6 +15,9 @@ class RuangSeeder extends Seeder
     public function run()
     {
         //
-        
+        Ruang::create([
+            'nama_ruang' => 'Ruang H1',
+            'singkatan_ruang' => 'H1'
+        ]);
     }
 }

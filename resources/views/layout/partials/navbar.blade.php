@@ -21,9 +21,9 @@
 				</a>
 			</div>
 
-			<div  class="menu-item me-lg-1">
-				<a class="menu-link py-3" href="{{ url('/lokasi') }}">
-					<span class="menu-title">Aset</span>
+			<div  class="menu-item @if($halaman == 'kategori') here @endif me-lg-1">
+				<a class="menu-link py-3" href="{{ url('/kategori') }}">
+					<span class="menu-title">Kategori</span>
 				</a>
 			</div>
 
