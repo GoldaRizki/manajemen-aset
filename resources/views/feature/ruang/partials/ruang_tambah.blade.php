@@ -8,6 +8,11 @@
         <input name="nama_ruang" type="text" id="nama_ruang_tambah" class="form-control @error('nama_ruang', 'error_tambah') is-invalid @enderror form-control-solid" placeholder=""/>
     </div>
 
+        <div class="mb-10">
+        <label for="singkatan_ruang_tambah" class="form-label">Singkatan</label>
+        <input name="singkatan_ruang" type="text" id="singkatan_ruang_tambah" class="form-control @error('singkatan_ruang', 'error_tambah') is-invalid @enderror form-control-solid" placeholder=""/>
+    </div>
+
     @if ($errors->error_tambah->any())
     <div class="mb-10">
         <span class="text-danger">Pastikan data yang dimasukan sesuai dan tidak kosong!</span>

@@ -2,6 +2,7 @@
 
 namespace Database\Seeders;
 
+use Database\Seeders\RuangSeeder;
 use Illuminate\Database\Seeder;
 
 
@@ -16,7 +17,7 @@ class DatabaseSeeder extends Seeder
     {
         // \App\Models\User::factory(10)->create();
         $this->call([
-            LokasiSeeder::class
+            RuangSeeder::class
         ]);
     }
 }

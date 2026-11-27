@@ -16,6 +16,7 @@ class CreateRuang extends Migration
         Schema::create('ruang', function (Blueprint $table) {
             $table->id();
             $table->string('nama_ruang', 100);
+            $table->string('singkatan_ruang', 30);
             $table->timestamps();
         });
     }

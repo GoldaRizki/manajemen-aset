@@ -21,7 +21,8 @@ class RuangController extends Controller
 
     public function create(Request $request){
         $data = $request->validateWithBag('error_tambah', [
-            'nama_ruang' => 'required'
+            'nama_ruang' => 'required',
+            'singkatan_ruang' => 'required'
         ]);
 
         Ruang::create($data);
@@ -33,7 +34,8 @@ class RuangController extends Controller
     public function update(Request $request){
         $data = $request->validateWithBag('error_update', [
             'id' => 'required|numeric',
-            'nama_ruang' => 'required'
+            'nama_ruang' => 'required',
+            'singkatan_ruang' => 'required'
         ]);
 
         Ruang::find($data['id'])->update($data);

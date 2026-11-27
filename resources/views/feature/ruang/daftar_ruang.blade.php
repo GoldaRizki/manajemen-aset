@@ -9,10 +9,12 @@
 				<!--begin::Table-->
 			<table class="table table-row-bordered table-row-dashed gy-4 align-middle fw-bolder">
 				<!--begin::Head-->
-				<thead class="fs-7 text-gray-400 text-uppercase">
+				<thead class="fs-5 text-gray-400 text-uppercase">
 					<tr>
 						<th>No</th>
 						<th class="min-w-200px">Ruang</th>
+						<th>Singkatan</th>
+
 						<th colspan="2" class="text-center">Aksi</th>
 
 					</tr>
@@ -24,9 +26,10 @@
 						<tr>
 							<td>{{ $loop->iteration }}</td>
 							<td>{{ $r->nama_ruang }}</td>
+							<td>{{ $r->singkatan_ruang }}</td>
 							<td class="text-center">
 								<button type="button" class="btn btn-sm btn-warning" 
-								onclick="setModalEdit({{ $r->id }}, '{{ $r->nama_ruang }}')"
+								onclick="setModalEdit({{ $r->id }}, '{{ $r->nama_ruang }}', '{{ $r->singkatan_ruang }}')"
 										data-bs-toggle="modal" 
 										data-bs-target="#modal_edit">Edit</button>
 							</td>

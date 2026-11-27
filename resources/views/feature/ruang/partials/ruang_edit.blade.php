@@ -11,6 +11,11 @@
         <input type="text" name="nama_ruang" id="nama_ruang_edit" class="form-control form-control-solid @error('nama_ruang', 'error_update') is-invalid @enderror" placeholder="..."/>
     </div>
 
+        <div class="mb-10">
+        <label for="singkatan_ruang_edit" class="form-label">Singkatan</label>
+        <input type="text" name="singkatan_ruang" id="singkatan_ruang_edit" class="form-control form-control-solid @error('singkatan_ruang', 'error_update') is-invalid @enderror" placeholder="..."/>
+    </div>
+
     <div class="mb-10">
         <button type="submit" class="btn btn-bg-danger text-light">Ubah</button>
         <button type="button" onclick="reset_modal_edit()" data-bs-dismiss="modal" class="btn btn-bg-secondary">Batal</button>
@@ -27,9 +32,11 @@
 
 <script>
 
-    function setModalEdit(id, nama_ruang){
+    function setModalEdit(id, nama_ruang, singkatan_ruang){
         document.getElementById('edit_id').value = id;
         document.getElementById('nama_ruang_edit').value = nama_ruang;
+        document.getElementById('singkatan_ruang_edit').value = singkatan_ruang;
+
     }
 
 

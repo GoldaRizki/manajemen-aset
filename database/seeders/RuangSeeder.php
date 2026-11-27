@@ -2,10 +2,9 @@
 
 namespace Database\Seeders;
 
-use App\Models\Lokasi;
 use Illuminate\Database\Seeder;
 
-class LokasiSeeder extends Seeder
+class RuangSeeder extends Seeder
 {
     /**
      * Run the database seeds.
@@ -15,9 +14,6 @@ class LokasiSeeder extends Seeder
     public function run()
     {
         //
-
-        Lokasi::create([
-            'nama_lokasi' => 'Gorong-gorong'
-        ]);
+        
     }
 }

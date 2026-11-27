@@ -11,5 +11,7 @@ class Ruang extends Model
 
     protected $table = "ruang";
 
-    protected $fillable = ["nama_ruang"];
+    //protected $fillable = ["nama_ruang"];\
+
+    protected  $guarded = ['id'];
 }
