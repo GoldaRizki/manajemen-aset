@@ -2,6 +2,7 @@
 
 use App\Http\Controllers\AsetController;
 use App\Http\Controllers\KategoriController;
+use App\Http\Controllers\PendanaanController;
 use App\Http\Controllers\RuangController;
 use Illuminate\Support\Facades\Route;
 
@@ -31,7 +32,9 @@ Route::put('/kategori/put', [KategoriController::class, "create"]);
 Route::patch('/kategori/patch', [KategoriController::class, "update"]);
 Route::delete('/kategori/delete', [KategoriController::class, "delete"]);
 
-
-
+Route::get('/pendanaan', [PendanaanController::class, 'index']);
+Route::put('/pendanaan/put', [PendanaanController::class, 'create']);
+Route::patch('/pendanaan/patch', [PendanaanController::class, 'update']);
+Route::delete('/pendanaan/delete', [PendanaanController::class, 'delete']);
 
 Route::get('/aset', [AsetController::class, "index"]);

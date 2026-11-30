@@ -2,7 +2,7 @@
     @method('DELETE')
     @csrf
 
-    <p class="fs-5">Apakah anda yakin mau menghapus ruang tersebut?</p>
+    <p class="fs-5">Apakah anda yakin mau menghapus kategori tersebut?</p>
 
     <input type="hidden" name="id" id="hapus_id">
 

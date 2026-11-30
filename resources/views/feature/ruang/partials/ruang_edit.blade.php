@@ -3,17 +3,17 @@
     @method('PATCH')
     @csrf
 
-    <input type="hidden" name="id" id="edit_id">
+    <input type="hidden" value="{{ old('id') }}" name="id" id="edit_id">
 
 
     <div class="mb-10">
         <label for="nama_ruang_edit" class="form-label">Nama Ruang</label>
-        <input type="text" name="nama_ruang" id="nama_ruang_edit" class="form-control form-control-solid @error('nama_ruang', 'error_update') is-invalid @enderror" placeholder="..."/>
+        <input type="text" name="nama_ruang" value="{{ old('nama_ruang') }}" id="nama_ruang_edit" class="form-control form-control-solid @error('nama_ruang', 'error_update') is-invalid @enderror" placeholder="..."/>
     </div>
 
         <div class="mb-10">
         <label for="singkatan_ruang_edit" class="form-label">Singkatan</label>
-        <input type="text" name="singkatan_ruang" id="singkatan_ruang_edit" class="form-control form-control-solid @error('singkatan_ruang', 'error_update') is-invalid @enderror" placeholder="..."/>
+        <input type="text" name="singkatan_ruang" value="{{ old('singkatan_ruang') }}" id="singkatan_ruang_edit" class="form-control form-control-solid @error('singkatan_ruang', 'error_update') is-invalid @enderror" placeholder="..."/>
     </div>
 
     <div class="mb-10">

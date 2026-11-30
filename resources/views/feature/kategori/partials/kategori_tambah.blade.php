@@ -5,12 +5,12 @@
 
     <div class="mb-10">
         <label for="nama_kategori_tambah" class="form-label">Nama Kategori</label>
-        <input name="nama_kategori" type="text" id="nama_kategori_tambah" class="form-control @error('nama_kategori', 'error_tambah') is-invalid @enderror form-control-solid" placeholder=""/>
+        <input name="nama_kategori" value="{{ old('nama_kategori') }}" type="text" id="nama_kategori_tambah" class="form-control @error('nama_kategori', 'error_tambah') is-invalid @enderror form-control-solid" placeholder=""/>
     </div>
 
         <div class="mb-10">
         <label for="singkatan_kategori_tambah" class="form-label">Singkatan</label>
-        <input name="singkatan_kategori" type="text" id="singkatan_kategori_tambah" class="form-control @error('singkatan_kategori', 'error_tambah') is-invalid @enderror form-control-solid" placeholder=""/>
+        <input name="singkatan_kategori" value="{{ old('singkatan_kategori') }}" type="text" id="singkatan_kategori_tambah" class="form-control @error('singkatan_kategori', 'error_tambah') is-invalid @enderror form-control-solid" placeholder=""/>
     </div>
 
     @if ($errors->error_tambah->any())

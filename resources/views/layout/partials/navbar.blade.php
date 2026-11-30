@@ -27,6 +27,12 @@
 				</a>
 			</div>
 
+			<div  class="menu-item @if($halaman == 'pendanaan') here @endif me-lg-1">
+				<a class="menu-link py-3" href="{{ url('/pendanaan') }}">
+					<span class="menu-title">Sumber Pendanaan</span>
+				</a>
+			</div>
+
 			<div  class="menu-item me-lg-1">
 				<span class="menu-link py-3">
 					<span class="menu-title">Unit</span>

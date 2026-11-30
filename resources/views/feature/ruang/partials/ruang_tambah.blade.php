@@ -5,7 +5,7 @@
 
     <div class="mb-10">
         <label for="nama_ruang_tambah" class="form-label">Nama Ruang</label>
-        <input name="nama_ruang" type="text" id="nama_ruang_tambah" class="form-control @error('nama_ruang', 'error_tambah') is-invalid @enderror form-control-solid" placeholder=""/>
+        <input name="nama_ruang" value="{{ old('nama_ruang') }}" type="text" id="nama_ruang_tambah" class="form-control @error('nama_ruang', 'error_tambah') is-invalid @enderror form-control-solid" placeholder=""/>
     </div>
 
         <div class="mb-10">
