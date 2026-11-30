@@ -26,7 +26,6 @@ Route::put('/ruang/put', [RuangController::class, "create"]);
 Route::patch('/ruang/patch', [RuangController::class, "update"]);
 Route::delete('/ruang/delete', [RuangController::class, "delete"]);
 
-
 Route::get('/kategori', [KategoriController::class, "index"]);
 Route::put('/kategori/put', [KategoriController::class, "create"]);
 Route::patch('/kategori/patch', [KategoriController::class, "update"]);
@@ -36,5 +35,7 @@ Route::get('/pendanaan', [PendanaanController::class, 'index']);
 Route::put('/pendanaan/put', [PendanaanController::class, 'create']);
 Route::patch('/pendanaan/patch', [PendanaanController::class, 'update']);
 Route::delete('/pendanaan/delete', [PendanaanController::class, 'delete']);
+
+
 
 Route::get('/aset', [AsetController::class, "index"]);

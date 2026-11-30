@@ -21,7 +21,8 @@ class DatabaseSeeder extends Seeder
         $this->call([
             RuangSeeder::class,
             KategoriSeeder::class,
-            PendanaanSeeder::class
+            PendanaanSeeder::class,
+            UnitSeeder::class
         ]);
     }
 }
