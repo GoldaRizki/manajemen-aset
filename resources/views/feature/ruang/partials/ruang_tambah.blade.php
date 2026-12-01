@@ -1,5 +1,5 @@
 <!-- cukup form dan tombol close modals -->
- <form action="/ruang/put" method="POST">
+ <form action="{{ route('ruang.put') }}" method="POST">
     @method('PUT')
     @csrf
 

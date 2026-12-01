@@ -1,5 +1,5 @@
 <!-- cukup form dan tombol close modals -->
- <form action="/kategori/put" method="POST">
+ <form action="{{ route('kategori.put') }}" method="POST">
     @method('PUT')
     @csrf
 

@@ -1,4 +1,4 @@
-<form action="/kategori/delete" method="POST">
+<form action="{{ route('kategori.delete') }}" method="POST">
     @method('DELETE')
     @csrf
 

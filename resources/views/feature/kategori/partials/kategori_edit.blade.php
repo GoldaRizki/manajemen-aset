@@ -1,5 +1,5 @@
 
-<form action="/kategori/patch" method="POST">
+<form action="{{ route('kategori.patch') }}" method="POST">
     @method('PATCH')
     @csrf
 

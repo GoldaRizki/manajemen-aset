@@ -1,4 +1,4 @@
- <form action="/pendanaan/put" method="POST">
+ <form action="{{ route('pendanaan.put') }}" method="POST">
     @method('PUT')
     @csrf
 

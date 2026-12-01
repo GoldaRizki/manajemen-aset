@@ -1,5 +1,5 @@
 <!-- cukup form dan tombol close modals -->
- <form action="/unit/put" method="POST" enctype="multipart/form-data">
+ <form action="{{ route('unit.put') }}" method="POST" enctype="multipart/form-data">
     @method('PUT')
     @csrf
 

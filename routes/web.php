@@ -24,20 +24,20 @@ Route::get('/', function () {
 
 Route::get('/ruang', [RuangController::class, "index"])->name('ruang.get');
 Route::put('/ruang/put', [RuangController::class, "create"])->name('ruang.put');
-Route::patch('/ruang/patch', [RuangController::class, "update"])->name('ruang.update');
+Route::patch('/ruang/patch', [RuangController::class, "update"])->name('ruang.patch');
 Route::delete('/ruang/delete', [RuangController::class, "delete"])->name('ruang.delete');
 
-Route::get('/kategori', [KategoriController::class, "index"]);
-Route::put('/kategori/put', [KategoriController::class, "create"]);
-Route::patch('/kategori/patch', [KategoriController::class, "update"]);
-Route::delete('/kategori/delete', [KategoriController::class, "delete"]);
+Route::get('/kategori', [KategoriController::class, "index"])->name('kategori.get');
+Route::put('/kategori/put', [KategoriController::class, "create"])->name('kategori.put');
+Route::patch('/kategori/patch', [KategoriController::class, "update"])->name('kategori.patch');
+Route::delete('/kategori/delete', [KategoriController::class, "delete"])->name('kategori.delete');
 
-Route::get('/pendanaan', [PendanaanController::class, 'index']);
-Route::put('/pendanaan/put', [PendanaanController::class, 'create']);
-Route::patch('/pendanaan/patch', [PendanaanController::class, 'update']);
-Route::delete('/pendanaan/delete', [PendanaanController::class, 'delete']);
+Route::get('/pendanaan', [PendanaanController::class, 'index'])->name('pendanaan.get');
+Route::put('/pendanaan/put', [PendanaanController::class, 'create'])->name('pendanaan.put');
+Route::patch('/pendanaan/patch', [PendanaanController::class, 'update'])->name('pendanaan.patch');
+Route::delete('/pendanaan/delete', [PendanaanController::class, 'delete'])->name('pendanaan.delete');
 
-Route::get('/unit', [UnitController::class, "index"]);
-Route::put('/unit/put', [UnitController::class, "create"]);
+Route::get('/unit', [UnitController::class, "index"])->name('unit.get');
+Route::put('/unit/put', [UnitController::class, "create"])->name('unit.put');
 
 Route::get('/aset', [AsetController::class, "index"]);

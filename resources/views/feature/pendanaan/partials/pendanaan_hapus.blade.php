@@ -1,4 +1,4 @@
-<form action="/pendanaan/delete" method="POST">
+<form action="{{ route('pendanaan.delete') }}" method="POST">
     @method('DELETE')
     @csrf
 
