@@ -8,7 +8,7 @@
 
     <div class="mb-10">
         <button type="submit" class="btn btn-bg-danger text-light">Hapus</button>
-        <button type="button" onclick="reset_modal_hapus()" data-bs-dismiss="modal" class="btn btn-bg-secondary">Batal</button>
+        <button type="button" data-bs-dismiss="modal" class="btn btn-bg-secondary">Batal</button>
     </div>
 
 </form>

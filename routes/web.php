@@ -4,6 +4,7 @@ use App\Http\Controllers\AsetController;
 use App\Http\Controllers\KategoriController;
 use App\Http\Controllers\PendanaanController;
 use App\Http\Controllers\RuangController;
+use App\Http\Controllers\UnitController;
 use Illuminate\Support\Facades\Route;
 
 /*
@@ -36,6 +37,6 @@ Route::put('/pendanaan/put', [PendanaanController::class, 'create']);
 Route::patch('/pendanaan/patch', [PendanaanController::class, 'update']);
 Route::delete('/pendanaan/delete', [PendanaanController::class, 'delete']);
 
-
+Route::get('/unit', [UnitController::class, "index"]);
 
 Route::get('/aset', [AsetController::class, "index"]);

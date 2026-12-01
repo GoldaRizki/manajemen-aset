@@ -33,13 +33,12 @@
 				</a>
 			</div>
 
-			<div  class="menu-item me-lg-1">
-				<span class="menu-link py-3">
+			<div  class="menu-item @if($halaman == 'unit') here @endif me-lg-1">
+				<a class="menu-link py-3" href="{{ url('/unit') }}">
 					<span class="menu-title">Unit</span>
-					<span class="menu-arrow d-lg-none"></span>
-				</span>
-				
+				</a>
 			</div>
+
 			<div  class="menu-item me-lg-1">
 				<span class="menu-link py-3">
 					<span class="menu-title">Riwayat</span>

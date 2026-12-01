@@ -101,26 +101,41 @@
 					
 	<script>
 
-		function reset_modal_tambah(){
-			let form_tambah = document.getElementById('modal_tambah').getElementsByTagName('form');
+
+		modal_tambah = document.getElementById('modal_tambah');
+
+		modal_tambah.addEventListener('hidden.bs.modal', function () {
+
+			let form_tambah = modal_tambah.getElementsByTagName('form');
 			form_tambah.forEach(form => {
 				form.reset();				
 			});
-		}
 
-		function reset_modal_edit(){
-			let form_tambah = document.getElementById('modal_edit').getElementsByTagName('form');
-			form_tambah.forEach(form => {
+		});
+
+
+		modal_edit = document.getElementById('modal_edit');
+
+		modal_edit.addEventListener('hidden.bs.modal', () => {
+			
+			let form_edit= modal_edit.getElementsByTagName('form');
+			form_edit.forEach(form => {
 				form.reset();				
 			});
-		}
 
-		function reset_modal_hapus(){
-			let modal_hapus = document.getElementById('modal_hapus').getElementsByTagName('form');
-			modal_hapus.forEach(form => {
+		});
+
+		modal_hapus = document.getElementById('modal_hapus');
+
+		modal_hapus.addEventListener('hidden.bs.modal', () => {
+
+			let form_hapus = modal_hapus.getElementsByTagName('form');
+			form_hapus.forEach(form => {
 				form.reset();				
 			});
-		}
+
+		});
+
 
 	</script>
 

@@ -10,7 +10,7 @@
 
         <div class="mb-10">
         <label for="singkatan_ruang_tambah" class="form-label">Singkatan</label>
-        <input name="singkatan_ruang" type="text" id="singkatan_ruang_tambah" class="form-control @error('singkatan_ruang', 'error_tambah') is-invalid @enderror form-control-solid" placeholder=""/>
+        <input name="singkatan_ruang" value="{{ old('singkatan_ruang') }}" type="text" id="singkatan_ruang_tambah" class="form-control @error('singkatan_ruang', 'error_tambah') is-invalid @enderror form-control-solid" placeholder=""/>
     </div>
 
     @if ($errors->error_tambah->any())
@@ -21,7 +21,7 @@
 
     <div class="mb-10">
         <button type="submit" class="btn btn-bg-danger text-light">Tambah</button>
-        <button type="button" onclick="reset_modal_tambah()" data-bs-dismiss="modal" class="btn btn-bg-secondary">Batal</button>
+        <button type="button" data-bs-dismiss="modal" class="btn btn-bg-secondary">Batal</button>
     </div>
 
 </form>

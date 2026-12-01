@@ -15,6 +15,9 @@ class CreateUnit extends Migration
     {
         Schema::create('unit', function (Blueprint $table) {
             $table->id();
+            $table->string('nama_unit', 50);
+            $table->string('singkatan_unit', 20);
+            $table->string('gambar_unit');
             $table->timestamps();
         });
     }
