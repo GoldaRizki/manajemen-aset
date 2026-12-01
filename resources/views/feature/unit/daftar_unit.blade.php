@@ -29,7 +29,7 @@
 							<td>{{ $u->nama_unit }}</td>
 							<td>{{ $u->singkatan_unit }}</td>
                             <td>
-                                <img src="/assets/media/flags/palestine.svg" alt="gambar tidak ditemukan"  style="width:100px;height:100px;">
+                                <img src="{{ url('/storage/' . $u->gambar_unit) }}" alt="gambar tidak ditemukan"  style="width:210px;height:auto;">
 
                             </td>
 							<td class="text-center">

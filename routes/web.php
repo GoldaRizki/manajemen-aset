@@ -22,10 +22,10 @@ Route::get('/', function () {
     return view('welcome');
 });
 
-Route::get('/ruang', [RuangController::class, "index"]);
-Route::put('/ruang/put', [RuangController::class, "create"]);
-Route::patch('/ruang/patch', [RuangController::class, "update"]);
-Route::delete('/ruang/delete', [RuangController::class, "delete"]);
+Route::get('/ruang', [RuangController::class, "index"])->name('ruang.get');
+Route::put('/ruang/put', [RuangController::class, "create"])->name('ruang.put');
+Route::patch('/ruang/patch', [RuangController::class, "update"])->name('ruang.update');
+Route::delete('/ruang/delete', [RuangController::class, "delete"])->name('ruang.delete');
 
 Route::get('/kategori', [KategoriController::class, "index"]);
 Route::put('/kategori/put', [KategoriController::class, "create"]);

@@ -22,7 +22,7 @@ class DatabaseSeeder extends Seeder
             RuangSeeder::class,
             KategoriSeeder::class,
             PendanaanSeeder::class,
-            UnitSeeder::class
+
         ]);
     }
 }

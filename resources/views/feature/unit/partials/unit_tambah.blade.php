@@ -13,8 +13,11 @@
         <input name="singkatan_unit" value="{{ old('singkatan_unit') }}" type="text" id="singkatan_unit_tambah" class="form-control @error('singkatan_unit', 'error_tambah') is-invalid @enderror form-control-solid" placeholder=""/>
     </div>
 
+    <div class="mb-5">
+        <input type="file" accept="image/*" name="gambar_unit" value="{{ old('gambar_unit') }}" style="@error('gambar_unit', 'error_tambah') is-invalid @enderror mb-5" id="gambar_unit_tambah">
+    </div>
+
     <div class="mb-10">
-        <input type="file" accept="image/*" name="gambar_unit" value="{{ old('gambar_unit') }}" style="@error('gambar_unit', 'error_tambah') is-invalid @enderror" id="gambar_unit_tambah">
         <image id="lihat_gambar_unit_tambah" style="width: 100%; height: auto; display: block;" />
     </div>
 

@@ -25,8 +25,15 @@ class UnitController extends Controller
             'gambar_unit' => 'required|max:5000|mimetypes:image/*'
         ]);
 
+        if ($request->hasFile('gambar_unit')) {
 
-        // kurang validasi gambar dan masukkan gambar ke dalam fileSystem
+            $path = $request->file('gambar_unit')->store('gambar_unit', 'public');
+
+            $data['gambar_unit'] = $path;
+
+            Unit::create($data);
+
+        }
 
         //Unit::create($data);
 
