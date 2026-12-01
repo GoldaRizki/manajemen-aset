@@ -38,5 +38,6 @@ Route::patch('/pendanaan/patch', [PendanaanController::class, 'update']);
 Route::delete('/pendanaan/delete', [PendanaanController::class, 'delete']);
 
 Route::get('/unit', [UnitController::class, "index"]);
+Route::put('/unit/put', [UnitController::class, "create"]);
 
 Route::get('/aset', [AsetController::class, "index"]);

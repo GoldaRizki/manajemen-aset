@@ -1,5 +1,5 @@
 <!-- cukup form dan tombol close modals -->
- <form action="/unit/put" method="POST">
+ <form action="/unit/put" method="POST" enctype="multipart/form-data">
     @method('PUT')
     @csrf
 
@@ -14,7 +14,7 @@
     </div>
 
     <div class="mb-10">
-        <input type="file" accept="image/*" name="gambar_unit" id="gambar_unit_tambah">
+        <input type="file" accept="image/*" name="gambar_unit" value="{{ old('gambar_unit') }}" style="@error('gambar_unit', 'error_tambah') is-invalid @enderror" id="gambar_unit_tambah">
         <image id="lihat_gambar_unit_tambah" style="width: 100%; height: auto; display: block;" />
     </div>
 
@@ -34,8 +34,8 @@
 
 <script>
 
-    gambar_unit_tambah = document.getElementById('gambar_unit_tambah')
-    lihat_gambar_unit_tambah = document.getElementById('lihat_gambar_unit_tambah')
+    gambar_unit_tambah = document.getElementById('gambar_unit_tambah');
+    lihat_gambar_unit_tambah = document.getElementById('lihat_gambar_unit_tambah');
 
     gambar_unit_tambah.addEventListener( 'change', (event) => {
 
@@ -66,6 +66,8 @@
         }
 
     });
+
+
 
 
     modal_tambah = document.getElementById('modal_tambah');

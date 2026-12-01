@@ -16,4 +16,22 @@ class UnitController extends Controller
         return view('feature.unit.daftar_unit', ['halaman' => 'unit', 'unit' => $unit]);
     
     }
+
+    public function create(Request $request){
+
+        $data = $request->validateWithBag('error_tambah', [
+            'nama_unit' => 'required',
+            'singkatan_unit' => 'required',
+            'gambar_unit' => 'required|max:5000|mimetypes:image/*'
+        ]);
+
+
+        // kurang validasi gambar dan masukkan gambar ke dalam fileSystem
+
+        //Unit::create($data);
+
+        return redirect(url('/unit'))->with('pesan', 'Data berhasil ditambahkan');
+
+        
+    }
 }
