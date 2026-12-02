@@ -34,7 +34,7 @@
                             </td>
 							<td class="text-center">
 								<button type="button" class="btn btn-sm btn-warning" 
-								onclick="setModalEdit({{ $u->id }}, '{{ $u->nama_unit }}', '{{ $u->singkatan_unit }}', '{{ $u->gambar_unit }}')"
+								onclick="setModalEdit({{ $u->id }}, '{{ $u->nama_unit }}', '{{ $u->singkatan_unit }}', '{{ url('storage/' . $u->gambar_unit) }}')"
 										data-bs-toggle="modal" 
 										data-bs-target="#modal_edit">Edit</button>
 							</td>
